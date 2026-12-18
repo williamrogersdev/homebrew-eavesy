@@ -1,6 +1,6 @@
 cask "eavesy" do
-  version "0.26.0"
-  sha256 "fd2c8f7ddabaa4e0e21fea4b6dd5b26df47e01dd69a94ec1b134e9d9b6f6e5a1"
+  version "0.26.1"
+  sha256 "9037544c50a7a320f6d5e01709dc0e2f9eb22e8dcadb20f5192aadec4f3b2ebb"
 
   url "https://eavesy.com/api/downloads/mac/Eavesy_#{version}_aarch64.dmg"
   name "Eavesy"
